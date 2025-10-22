@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Administrador de Archivos</title>
+  <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Administrador de Archivos</h2>
+    <form id="formSubir">
+      <input type="file" id="inputArchivo" required />
+      <input type="text" id="inputCarpeta" placeholder="Nombre carpeta" required />
+      <button type="submit">Subir Archivo</button>
+    </form>
+
+    <div class="listas">
+      <div>
+        <h3>Carpetas</h3>
+        <div id="listaCarpetas">No hay carpetas.</div>
+      </div>
+      <div>
+        <h3>Archivos</h3>
+        <div id="listaArchivos">Selecciona una carpeta</div>
+      </div>
+    </div>
+
+    <div id="acciones">
+      <button id="btnCopiar" disabled>Copiar</button>
+      <button id="btnPegar" disabled>Pegar</button>
+      <button id="btnMover" disabled>Mover</button>
+      <button id="btnEliminar" disabled>Eliminar</button>
+    </div>
+
+    <p id="mensaje"></p>
+  </div>
+  <script src = "main.js"></script>
+</body>
+</html>
